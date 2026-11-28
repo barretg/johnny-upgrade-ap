@@ -1116,8 +1116,29 @@
     const originalShopCreate = window.ShopState.create;
     window.ShopState.create = function () {
       originalShopCreate.apply(this, arguments);
+      ensureShopPlayButton(this);
       ap.syncCash();
     };
+
+    // Vanilla create ends with `if (game.ldat.spd.v) { <Play button + Space> } else { <shopJohnny
+    // sprite> }`: the "buy Speed first" overlay, which also withholds the only way out of the shop.
+    // generate_early gives one Speed up front, but spd.v is still 0 whenever the shop is drawn
+    // before the received items have been applied (connect/replay timing), and nothing ever
+    // re-runs create to add the button afterwards. That is a softlock, so the else branch is
+    // undone here: drop the overlay and build the Play button exactly as the if branch does.
+    function ensureShopPlayButton(state) {
+      if (!window.shopObj || !window.shopObj.dsp || window.shopObj.btnPlay) return;
+      for (const child of (window.shopObj.dsp.children || []).slice()) {
+        if (child && child.key === "shopJohnny") child.destroy();
+      }
+      const btn = window.shopObj.dsp.create(602, 525, "btnShopPlay");
+      btn.anchor.setTo(0.5, 0);
+      btn.scale.x = btn.scale.y = 0.5;
+      btn.inputEnabled = true;
+      btn.events.onInputDown.add(window.shopLeave, state);
+      state.game.input.keyboard.addKey(window.Phaser.Keyboard.SPACEBAR).onDown.add(window.shopLeave, state);
+      window.shopObj.btnPlay = btn;
+    }
 
     // Flush on the way out too, so a session that ends in the shop (tab closed, disconnect) does
     // not leave the last visit's spending unreported -- otherwise the server still holds the
