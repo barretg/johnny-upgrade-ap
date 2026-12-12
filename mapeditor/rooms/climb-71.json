@@ -1,0 +1,155 @@
+{
+ "name": "climb-71",
+ "type": "climb",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -71,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -143,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -214,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -286,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -357,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -429,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -500,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  }
+ ],
+ "start": {
+  "x": 250,
+  "y": 0
+ },
+ "goal": {
+  "x": 600,
+  "y": -545
+ },
+ "grade": {
+  "hash": "017a12cf933b",
+  "options": [
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 147
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 144
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 143
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 139
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 136
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 135
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 99
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 94
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 91
+   }
+  ]
+ }
+}

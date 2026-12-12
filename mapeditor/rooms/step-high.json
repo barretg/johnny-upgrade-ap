@@ -1,0 +1,145 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "step-high",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 350,
+   "y": -160,
+   "w": 100,
+   "h": 160
+  }
+ ],
+ "grade": {
+  "hash": "f51a028a3af8",
+  "options": [
+   {
+    "speed": 1,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 216
+   },
+   {
+    "speed": 2,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 1,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 216
+   },
+   {
+    "speed": 2,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "name": "climb-83",
+ "type": "climb",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -83,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -167,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -250,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -333,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -417,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  },
+  {
+   "kind": "plat",
+   "x": 280,
+   "y": -500,
+   "w": 240,
+   "h": 20,
+   "semi": 1
+  }
+ ],
+ "start": {
+  "x": 250,
+  "y": 0
+ },
+ "goal": {
+  "x": 600,
+  "y": -545
+ },
+ "grade": {
+  "hash": "07a9a63ec772",
+  "options": [
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 108
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 106
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 103
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 100
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 103
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 102
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 99
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 95
+   }
+  ]
+ }
+}

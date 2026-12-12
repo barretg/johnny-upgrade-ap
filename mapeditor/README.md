@@ -756,6 +756,33 @@ is absent, plus an **export** link per module -- nothing in a browser can *solve
 module, so one saved in the game page stays unsolved until its file reaches
 `solver/solve-module.js`.
 
+## Generating a dungeon
+
+`tools/generate-dungeon.js` is the compact alternative to the band generator below: a branching
+maze of rooms that share their walls, on an 8 x 6 grid, with the spawn in the middle and the boss
+room underneath.
+
+```
+node mapeditor/tools/build-rooms.js          # write mapeditor/rooms/ (grades survive if geometry did)
+node solver/grade-room.js                    # grade whatever is ungraded
+node mapeditor/tools/generate-dungeon.js --seed 1
+node solver/verify-dungeon.js mapeditor/maps/dungeon-1.json --limit 14
+```
+
+- **Rooms** (`mapeditor/rooms/`) are the locks. Most are lifted from the vanilla stage; `from` in
+  each file says where. They are not modules: a room fills exactly one 800 x 400 cell.
+- **Grades are per stat, not a rung.** A rung is one point on a fixed item order, and Archipelago
+  hands items out in any order. A room's grade lists the trade-offs ("Jump 6, or Jump 2 with Double
+  Jump"), measured from a standstill in the doorway so that it holds whatever came before it.
+- **The maze** is a growing tree with loops added. A lock may ask for only a few items more than
+  the room it leaves, and the least used locks are preferred, so branches want different upgrades.
+- **The pick** is the candidate (of `--tries`) that does best when random item orders are played
+  against its logic: how many upgrades in a row open nothing. The generator prints that.
+- **Every round restarts at the spawn**, so one-way drops cannot strand anyone.
+
+The `.logic.json` sidecar gives each check's `requires`: alternatives, each naming every stat and a
+Time Limit tier. The apworld does not read it yet.
+
 ## Generating a whole map from the library
 
 `tools/generate-map.js` assembles the module library into a complete, playable level whose
@@ -896,6 +923,7 @@ Three, in rising order of how much they prove and how much they cost.
 ```
 node mapeditor/tools/test-geometry.js        # pure geometry, no browser
 node mapeditor/tools/test-generate.js        # the generated map's structural claims
+node mapeditor/tools/test-dungeon.js         # the dungeon generator and its logic
 msedge --headless=new --dump-dom mapeditor/tools/uicheck.html   # the editor UI
 node solver/verify-map.js mapeditor/maps/generated-1.json --quick   # what the map really gates
 node mapeditor/tools/e2e/server.js           # the shipped userscript + the game

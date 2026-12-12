@@ -1,0 +1,167 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "robot-tunnel-pair",
+ "from": "robot-pair, compacted",
+ "hazards": true,
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": -400,
+   "w": 800,
+   "h": 300
+  },
+  {
+   "kind": "ene",
+   "x": 350,
+   "y": 1,
+   "w": 0,
+   "h": 0,
+   "typ": "robot",
+   "xx": 0,
+   "yy": 0,
+   "xmin": 350,
+   "xmax": 350,
+   "ymin": -20,
+   "ymax": 20
+  },
+  {
+   "kind": "ene",
+   "x": 600,
+   "y": 1,
+   "w": 0,
+   "h": 0,
+   "typ": "robot",
+   "xx": 0,
+   "yy": 0,
+   "xmin": 600,
+   "xmax": 600,
+   "ymin": -20,
+   "ymax": 20
+  }
+ ],
+ "grade": {
+  "hash": "e348304f477d",
+  "options": [
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 99
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 188
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 164
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 152
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 108
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 224
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 188
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 164
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 144
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 119
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 103
+   },
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 92
+   }
+  ]
+ }
+}

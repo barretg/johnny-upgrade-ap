@@ -1,0 +1,89 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "step-low",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 350,
+   "y": -75,
+   "w": 100,
+   "h": 75
+  }
+ ],
+ "grade": {
+  "hash": "c1656284635d",
+  "options": [
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 216
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   }
+  ]
+ }
+}

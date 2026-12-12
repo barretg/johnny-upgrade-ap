@@ -1,0 +1,266 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "vanilla-saw-run",
+ "from": "plat 7 and ene 1",
+ "hazards": true,
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "ene",
+   "x": 400,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "typ": "saw",
+   "xx": 6.4,
+   "yy": 0,
+   "xmin": 220,
+   "xmax": 580,
+   "ymin": -20,
+   "ymax": 20
+  }
+ ],
+ "grade": {
+  "hash": "6a00fef4576b",
+  "options": [
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 240
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 231
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 300
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 267
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 243
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 167
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 136
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 116
+   },
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 99
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 280
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 260
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 228
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 164
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 268
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 228
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 163
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 144
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 119
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 100
+   },
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 87
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 2,
+    "frames": 247
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 2,
+    "frames": 216
+   }
+  ]
+ }
+}

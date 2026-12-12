@@ -1,0 +1,114 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "spike-tunnel",
+ "from": "spike-corridor, compacted",
+ "hazards": true,
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": -400,
+   "w": 800,
+   "h": 300
+  },
+  {
+   "kind": "spike",
+   "x": 380,
+   "y": -60,
+   "w": 60,
+   "h": 60
+  }
+ ],
+ "grade": {
+  "hash": "edf654721581",
+  "options": [
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 192
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 167
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 136
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 116
+   },
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 99
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 227
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 192
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 171
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 158
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "pit-wide",
+ "from": "gap-wide, compacted",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 180,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 620,
+   "y": 0,
+   "w": 180,
+   "h": 100
+  },
+  {
+   "kind": "plat",
+   "x": 180,
+   "y": 60,
+   "w": 440,
+   "h": 40
+  },
+  {
+   "kind": "spike",
+   "x": 180,
+   "y": 30,
+   "w": 440,
+   "h": 30
+  }
+ ],
+ "grade": {
+  "hash": "4c86532488a8",
+  "options": [
+   {
+    "speed": 8,
+    "jump": 7,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 5,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 2,
+    "jump": 8,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 6,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 3,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 180
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 152
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 132
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 120
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 8,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 86
+   },
+   {
+    "speed": 10,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 75
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 182
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 179
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 164
+   },
+   {
+    "speed": 2,
+    "jump": 8,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 183
+   },
+   {
+    "speed": 4,
+    "jump": 3,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 139
+   }
+  ]
+ }
+}

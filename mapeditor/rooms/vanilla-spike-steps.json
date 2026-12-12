@@ -1,0 +1,312 @@
+{
+ "type": "gate",
+ "start": {
+  "x": -50,
+  "y": 0
+ },
+ "goal": {
+  "x": 850,
+  "y": -45
+ },
+ "name": "vanilla-spike-steps",
+ "from": "plat 2 and spikes 1, 2",
+ "objects": [
+  {
+   "kind": "plat",
+   "x": 0,
+   "y": 0,
+   "w": 800,
+   "h": 100
+  },
+  {
+   "kind": "spike",
+   "x": 230,
+   "y": -30,
+   "w": 60,
+   "h": 30
+  },
+  {
+   "kind": "spike",
+   "x": 320,
+   "y": -70,
+   "w": 60,
+   "h": 70
+  },
+  {
+   "kind": "plat",
+   "x": 390,
+   "y": -120,
+   "w": 160,
+   "h": 120
+  }
+ ],
+ "grade": {
+  "hash": "cde44418e522",
+  "options": [
+   {
+    "speed": 2,
+    "jump": 10,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 7,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 172
+   },
+   {
+    "speed": 4,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 160
+   },
+   {
+    "speed": 6,
+    "jump": 5,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 4,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 4,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 1,
+    "jump": 2,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 216
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 156
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 140
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 111
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 96
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 0,
+    "frames": 80
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 184
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 155
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 136
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 124
+   },
+   {
+    "speed": 6,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 100
+   },
+   {
+    "speed": 8,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 88
+   },
+   {
+    "speed": 10,
+    "jump": 1,
+    "doubleJump": 0,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 79
+   },
+   {
+    "speed": 1,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 180
+   },
+   {
+    "speed": 2,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 152
+   },
+   {
+    "speed": 3,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 132
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 2,
+    "ammo": 0,
+    "frames": 120
+   },
+   {
+    "speed": 1,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 240
+   },
+   {
+    "speed": 2,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 215
+   },
+   {
+    "speed": 3,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 195
+   },
+   {
+    "speed": 4,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 187
+   },
+   {
+    "speed": 6,
+    "jump": 0,
+    "doubleJump": 0,
+    "hearts": 3,
+    "ammo": 0,
+    "frames": 164
+   },
+   {
+    "speed": 2,
+    "jump": 9,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 183
+   },
+   {
+    "speed": 3,
+    "jump": 7,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 160
+   },
+   {
+    "speed": 4,
+    "jump": 6,
+    "doubleJump": 0,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 139
+   },
+   {
+    "speed": 4,
+    "jump": 1,
+    "doubleJump": 1,
+    "hearts": 1,
+    "ammo": 1,
+    "frames": 139
+   }
+  ]
+ }
+}
